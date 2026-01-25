@@ -19,9 +19,6 @@
 
 * **Prompt:** "To ensure the application never crashes for the end-user (even if I hit my API quota), help me write a `try/catch` block for the AI inference. If the AI fails, it should return a 'Simulation Mode' response with a pre-written System Design question (e.g., Rate Limiter design) so the interview flow isn't interrupted."
 
-## Phase 6: Polish & Optimization
-*Context: Cleaning up the codebase and improving the user experience before submission.*
-
 * **Prompt:** "I have a few leftover warnings in my project, like an unused `protocol` variable in `App.tsx` and a `tools.ts` file that conflicts with my new Durable Object class. How do I safely remove these to ensure my submission is clean and warning-free?"
 
 * **Prompt:** "The AI's responses are getting cut off mid-sentence because the default token limit is too low. How do I configure the `ai.run()` method in my Cloudflare Worker to increase `max_tokens` so it can provide full, detailed system design answers?"
