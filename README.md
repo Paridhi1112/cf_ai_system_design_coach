@@ -49,7 +49,7 @@ This project is hosted entirely on the **Cloudflare Developer Platform**.
 ## Quick Start
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/cf_ai_system_design_coach.git](https://github.com/YOUR_USERNAME/cf_ai_system_design_coach.git)
+git clone https://github.com/Paridhi1112/cf_ai_system_design_coach.git
 cd cf_ai_system_design_coach
 
 
